@@ -191,3 +191,11 @@ Please keep characters school-appropriate (no revealing clothing), and list each
 | Vite (build tool) | <https://vitejs.dev> | MIT |
 
 There are no photos of real people anywhere in the game. Scientists appear as silhouettes and, once their name is restored, as simple stylised cartoon illustrations drawn in code from a few traits (hair, era clothing, accessories). These are not likenesses. All sounds are synthesized at runtime, with no audio files and no music.
+
+## Licence
+
+STEM IS FOR YOU © 2026 Snežana Kerndl is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (see [`LICENSE`](LICENSE)).
+
+You may use, share, translate and adapt the game for free for **non-commercial** purposes, such as schools and education projects, as long as you **credit the author** and share adapted versions **under the same licence**. Commercial use needs the author's permission.
+
+**Additional permission for Girls Go STEM:** the Girls Go STEM programme (EIT Community), its team, Teacher Ambassadors and participating schools may also use, share, translate, adapt and present the game, including in promotional and programme materials, without the non-commercial restriction, for the purposes of the Girls Go STEM programme only. The author must still be credited. Any other use falls under CC BY-NC-SA 4.0 alone. Third-party components listed above keep their own licences.
