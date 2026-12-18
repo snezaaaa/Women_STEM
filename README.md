@@ -196,4 +196,6 @@ There are no photos of real people anywhere in the game. Scientists appear as si
 
 STEM IS FOR YOU © 2026 Snežana Kerndl is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (see [`LICENSE`](LICENSE)).
 
-You may use, share, translate and adapt the game for free for **non-commercial** purposes, such as schools and education projects, as long as you **credit the author** and share adapted versions **under the same licence**. Commercial use needs the author's permission. Third-party components listed above keep their own licences.
+You may use, share, translate and adapt the game for free for **non-commercial** purposes, such as schools and education projects, as long as you **credit the author** and share adapted versions **under the same licence**. Commercial use needs the author's permission.
+
+**Additional permission for Girls Go STEM:** the Girls Go STEM programme (EIT Community), its team, Teacher Ambassadors and participating schools may also use, share, translate, adapt and present the game, including in promotional and programme materials, without the non-commercial restriction, for the purposes of the Girls Go STEM programme only. The author must still be credited. Any other use falls under CC BY-NC-SA 4.0 alone. Third-party components listed above keep their own licences.
